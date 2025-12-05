@@ -1,0 +1,16 @@
+# Clear Screen
+
+%V(0,0,-,-,-)%VB
+%V(0,0,-,-,-)
+
+# Status Bar -------------------------------------------
+
+# Time in the left corner
+
+# Time remaining in song and play/ pause in center 
+
+# Battery in right corner TEXT FOR NOW, PIC WHEN ICONS
+% 
+
+# Opening Screen ---------------------------------------
+
